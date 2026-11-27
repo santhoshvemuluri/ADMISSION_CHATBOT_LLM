@@ -52,3 +52,10 @@ uvicorn app:app --reload
 - `GET /health` — Service health & indexed chunk count
 - `POST /chat` — Ask an admission question (`{"query": "What is the B.Tech fee?"}`)
 - `GET /benchmark` — Live Precision@1, Recall@3, and MRR comparison
+
+## Live Demo & Endpoints
+
+- **Live Chat UI:** [https://admission-chatbot-llm.onrender.com](https://admission-chatbot-llm.onrender.com)
+- **Live Benchmark (Hybrid RAG vs. TF-IDF):** [https://admission-chatbot-llm.onrender.com/benchmark](https://admission-chatbot-llm.onrender.com/benchmark)
+- **Interactive API Docs (Swagger UI):** [https://admission-chatbot-llm.onrender.com/docs](https://admission-chatbot-llm.onrender.com/docs)
+- **Health Check:** [https://admission-chatbot-llm.onrender.com/health](https://admission-chatbot-llm.onrender.com/health)
