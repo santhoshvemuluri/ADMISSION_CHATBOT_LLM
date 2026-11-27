@@ -1,0 +1,52 @@
+[
+  {
+    "query": "What is the annual tuition fee for B.Tech under convener quota?",
+    "expected_section": "Fee Structure",
+    "expected_keywords": ["77,800", "3,11,200"]
+  },
+  {
+    "query": "What is the annual fee for M.Tech programs?",
+    "expected_section": "Fee Structure",
+    "expected_keywords": ["81,600", "M.Tech"]
+  },
+  {
+    "query": "How many B.Tech branches and total seats are available?",
+    "expected_section": "Programs Offered and Intake",
+    "expected_keywords": ["1,440", "CSE"]
+  },
+  {
+    "query": "What is the EAPCET and PGECET counselling code for Pragati?",
+    "expected_section": "Counselling Codes and APSCHE Portals",
+    "expected_keywords": ["PRAG", "PRAG1"]
+  },
+  {
+    "query": "What eligibility is required for Category A and Category B admission?",
+    "expected_section": "Eligibility Criteria",
+    "expected_keywords": ["45%", "EAPCET"]
+  },
+  {
+    "query": "What papers and certificates do I need to bring for verification?",
+    "expected_section": "Required Documents",
+    "expected_keywords": ["Transfer Certificate", "Aadhaar"]
+  },
+  {
+    "query": "What is the highest salary package and total offers in 2026?",
+    "expected_section": "Placements and Career Support",
+    "expected_keywords": ["45 LPA", "ServiceNow", "1,680"]
+  },
+  {
+    "query": "How much does the hostel cost per year?",
+    "expected_section": "Hostel and Campus Facilities",
+    "expected_keywords": ["50,000", "90,000"]
+  },
+  {
+    "query": "Is college bus transportation available from Kakinada and Rajahmundry?",
+    "expected_section": "Transport and Bus Routes",
+    "expected_keywords": ["Kakinada", "Rajahmundry"]
+  },
+  {
+    "query": "Where is the Pragati campus and Kakinada city office located?",
+    "expected_section": "Contact and Helpdesk",
+    "expected_keywords": ["Surampalem", "pragati@pragati.ac.in"]
+  }
+]
