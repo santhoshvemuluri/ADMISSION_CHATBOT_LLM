@@ -1,26 +1,72 @@
 [SECTION: Programs Offered and Intake]
-Pragati Engineering College (Autonomous), Surampalem offers 10 B.Tech undergraduate branches with a total intake of 1,440 seats: Computer Science & Engineering (CSE - 360), Electronics & Communication Engineering (ECE - 240), CSE Artificial Intelligence (CAI - 180), CSE Data Science (CSD - 180), CSE AI & Machine Learning (CSM - 180), CSE Cyber Security (CSC - 60), Information Technology (INF - 60), Electrical & Electronics Engineering (EEE - 60), Mechanical Engineering (MEC - 60), and Civil Engineering (CIV - 60). The college also offers 4 M.Tech postgraduate specializations with a total intake of 63 seats: Power Electronics & Electric Drives (18), CAD/CAM (18), Computer Science & Engineering (18), and VLSI System Design (9).
+Pragati Engineering College (Autonomous), Surampalem offers 10 B.Tech branches (1,440 seats) and 4 M.Tech specializations (63 seats):
+- CSE: 360 seats | ECE: 240 seats
+- CSE Artificial Intelligence (CAI): 180 seats | CSE Data Science (CSD): 180 seats | CSE AI & Machine Learning (CSM): 180 seats
+- CSE Cyber Security (CSC): 60 seats | Information Technology (INF): 60 seats
+- EEE: 60 seats | Mechanical (MEC): 60 seats | Civil (CIV): 60 seats
+- M.Tech (63 seats): Power Electronics & Electric Drives (18), CAD/CAM (18), Computer Science & Engineering (18), and VLSI System Design (9).
 
 [SECTION: Eligibility Criteria]
-For B.Tech Category-A (Convener Quota, 70% seats), candidates must pass 10+2 (Intermediate) with Physics, Chemistry, and Mathematics (PCM) securing at least 45% aggregate marks (40% for SC/ST) along with a valid AP EAPCET rank. For B.Tech Category-B (Management/NRI Quota, 30% seats), 45% aggregate in 10+2 (PCM) is required; an EAPCET rank is not mandatory, and AP government fee reimbursement does not apply. For M.Tech admission, candidates need a valid GATE or AP PGECET score.
+Admission eligibility for Pragati Engineering College:
+- B.Tech Category-A (Convener Quota, 70% seats): 10+2 (Intermediate) with PCM securing at least 45% aggregate marks (40% for SC/ST) along with a valid AP EAPCET rank
+- B.Tech Category-B (Management/NRI Quota, 30% seats): 45% aggregate in 10+2 (PCM); an EAPCET rank is not mandatory, and AP government fee reimbursement does not apply
+- M.Tech Programs: Valid GATE or AP PGECET score.
 
 [SECTION: Fee Structure]
-As per the APHERMC approved fee structure, the annual Convener Quota (Category-A) tuition fee across all 10 B.Tech branches is INR 77,800 per year (total INR 3,11,200 for 4 years). The annual tuition fee for all 4 M.Tech specializations is INR 81,600 per year.
+As per the APHERMC approved fee structure:
+- B.Tech Convener Quota (Category-A): INR 77,800 per year across all 10 branches (total INR 3,11,200 for 4 years)
+- M.Tech Tuition Fee: INR 81,600 per year across all 4 specializations.
 
 [SECTION: Counselling Codes and APSCHE Portals]
-The official Pragati Engineering College counselling code for AP EAPCET and ECET is PRAG (also listed as PRAG, PRAGPU on the APHERMC page). The official code for AP PGECET is PRAG1. Students can check web options, seat allotment, and branch-wise closing ranks on the APSCHE CETS Portal and AP EAPCET Counselling Portal.
+Official Pragati Engineering College counselling codes and portals:
+- AP EAPCET & ECET Counselling Code: PRAG (also listed as PRAG, PRAGPU on the APHERMC page)
+- AP PGECET Counselling Code: PRAG1
+- Portals: Students can check web options, seat allotment, and branch-wise closing ranks on the APSCHE CETS Portal and AP EAPCET Counselling Portal.
 
 [SECTION: Required Documents]
-At the time of admission reporting, students must bring: AP EAPCET Rank Card, Hall Ticket, and Seat Allotment Order; 10th (SSC) Marks Memo and Pass Certificate; Intermediate (10+2) 1st and 2nd Year Marks Memos; Transfer Certificate (TC) and Study Certificates from Class 6 to 12; Residence Certificate or Ration Card for AP local status proof; Aadhaar Card (Original and Xerox) with 6 to 8 passport-size photographs; and Caste Certificate (SC/ST/BC/EWS) and Income Certificate for fee reimbursement applicants.
+Documents required at the time of admission reporting:
+- AP EAPCET Rank Card, Hall Ticket, and Seat Allotment Order
+- 10th (SSC) Marks Memo and Pass Certificate | Intermediate (10+2) 1st and 2nd Year Marks Memos
+- Transfer Certificate (TC) and Study Certificates from Class 6 to 12
+- Residence Certificate or Ration Card for AP local status proof
+- Aadhaar Card (Original and Xerox) with 6 to 8 passport-size photographs
+- Caste Certificate (SC/ST/BC/EWS) and Income Certificate for fee reimbursement applicants.
 
 [SECTION: Hostel and Campus Facilities]
-The Hostel Committee manages room allocation, mess menu, cleanliness, and campus security rules. Based on student portals, hostel fees generally range between INR 50,000 and INR 90,000 per year depending on the room type. Students should contact the Admission Office directly to confirm exact hostel fees and current boys/girls hostel vacancy.
+Hostel management and fee details:
+- Management: The Hostel Committee manages room allocation, mess menu, cleanliness, and campus security rules
+- Indicative Hostel Fee: Generally ranges between INR 50,000 and INR 90,000 per year depending on the room type (based on student portals)
+- Confirmation: Contact the Admission Office directly to confirm exact hostel fees and current boys/girls hostel vacancy.
 
 [SECTION: Transport and Bus Routes]
-College buses operate from Kakinada, Rajahmundry, Ramachandrapuram, Pithapuram, and nearby villages, with a women faculty member assigned to every bus. Based on student portals, the annual transport fee is approximately INR 23,000 to INR 25,000 per year. Exact stop-wise bus routes and latest fees can be confirmed with the Transport Office.
+College bus transport and fee details:
+- Routes: Buses operate from Kakinada, Rajahmundry, Ramachandrapuram, Pithapuram, and nearby villages
+- Safety: A women faculty member is assigned to every bus
+- Indicative Transport Fee: Approximately INR 23,000 to INR 25,000 per year (based on student portals); confirm exact stop-wise routes and latest fees with the Transport Office.
 
 [SECTION: Placements and Career Support]
-In the 2026 placement season (as on 25 June 2026), Pragati Engineering College achieved 1,680 total offers. The highest package is 45 LPA from ServiceNow (6 selects), followed by 40 LPA from Autodesk (1 select). Top volume recruiters include MRF Limited (215), TVS Break (184), TCS (176; 3.46 to 9 LPA), KYB Motorcycle Suspension (158), Schneider Electric (119), Savantis (114), Infosys (66), Talbros (60), ITC Infotech (57), and HCLTech (53).
+2026 placement season highlights (as on 25 June 2026):
+- Total Offers: 1,680 offers
+- Highest Packages: 45 LPA from ServiceNow (6 selects) and 40 LPA from Autodesk (1 select)
+- Top Volume Recruiters: MRF Limited (215), TVS Break (184), TCS (176; 3.46 to 9 LPA), KYB Motorcycle Suspension (158), Schneider Electric (119), Savantis (114), Infosys (66), Talbros (60), ITC Infotech (57), and HCLTech (53).
 
 [SECTION: Contact and Helpdesk]
-Pragati Engineering College campus is located at 3-180, ADB Road, Surampalem, Near Peddapuram, Kakinada District, Andhra Pradesh - 533437. Contact Phone: +91 7330826667, 08852 252233. Email: pragati@pragati.ac.in. Kakinada City Office: D.No: 2, 46-21, near D-Mart, Kakatiya Nagar, Kakinada (+91 7337458886).
+Official Pragati Engineering College contact details:
+- Campus Address: 3-180, ADB Road, Surampalem, Near Peddapuram, Kakinada District, Andhra Pradesh - 533437
+- Contact Phone: +91 7330826667, 08852 252233 | Email: pragati@pragati.ac.in
+- Kakinada City Office: D.No: 2, 46-21, near D-Mart, Kakatiya Nagar, Kakinada (+91 7337458886).
+
+[SECTION: Previous Year AP EAPCET Cutoff Ranks]
+AP EAPCET 2025 Indicative Closing Ranks (PRAG — AU Local Region):
+- CSE: OC ~17,783 (Girls ~16,548) | EWS ~21,238 | BC-D ~25,842 | BC-B ~30,075
+- CSM (AI & ML): OC ~19,073 | EWS ~21,921 | BC-D ~26,970 | BC-B ~35,277
+- CSC (Cyber Security): OC ~23,000 | CSD (Data Science): OC ~23,682 | CAI (AI): OC ~25,235
+- IT (INF): OC ~27,771 | ECE: OC ~28,436 (EWS ~30,897, BC-D ~39,417, BC-B ~46,686)
+- EEE: OC ~45,131 | Mechanical (MEC): OC ~55,819 | Civil (CIV): OC ~67,516.
+Note: Cutoffs vary every year based on APSCHE counselling rounds; for SC/ST or Management Quota details, contact pragati@pragati.ac.in.
+
+[SECTION: Scholarships and Fee Reimbursement]
+Government and institutional scholarships for Category-A (Convener Quota) students:
+- AP Government Post-Matric Scholarship (Fee Reimbursement / RTF): Available for eligible SC, ST, BC, EBC, Kapu, Minority, and Differently Abled students via the Jnanabhumi portal (jnanabhumi.ap.gov.in)
+- National Scholarship Portal (NSP) & AICTE Schemes: AICTE Pragati (for girls), Saksham, and Swanath scholarships via scholarships.gov.in
+- Rules: Minimum 75% attendance is mandatory to receive and renew fee reimbursement; Category-B (Management Quota) students are generally not eligible for state reimbursement.

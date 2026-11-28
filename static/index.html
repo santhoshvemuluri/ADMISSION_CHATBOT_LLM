@@ -49,7 +49,7 @@
       display: flex;
       flex-direction: column;
       padding: 20px 16px;
-      gap: 18px;
+      gap: 16px;
       flex-shrink: 0;
       overflow-y: auto;
     }
@@ -58,7 +58,7 @@
       display: flex;
       align-items: center;
       gap: 12px;
-      padding-bottom: 16px;
+      padding-bottom: 14px;
       border-bottom: 1px solid var(--border);
     }
 
@@ -221,6 +221,7 @@
     /* Main Chat Area */
     .main {
       flex: 1;
+      min-width: 0;
       display: flex;
       flex-direction: column;
       position: relative;
@@ -256,8 +257,8 @@
     /* Welcome Hero */
     .welcome {
       margin: auto;
-      max-width: 720px;
-      padding: 40px 10px 20px;
+      max-width: 740px;
+      padding: 28px 10px 20px;
       text-align: center;
       animation: fadeUp 0.35s ease;
     }
@@ -286,7 +287,7 @@
       font-size: 0.94rem;
       line-height: 1.6;
       max-width: 560px;
-      margin: 0 auto 28px;
+      margin: 0 auto 24px;
     }
 
     .prompt-grid {
@@ -585,6 +586,8 @@
 
     <div class="sidebar-actions">
       <button class="side-btn" onclick="resetChat()">+ New Conversation</button>
+      <a class="side-btn" href="https://pragati.ac.in" target="_blank" rel="noopener">Pragati Official Website ↗</a>
+      <a class="side-btn" href="https://eapcet-sche.aptonline.in" target="_blank" rel="noopener">APSCHE EAPCET Portal ↗</a>
       <a class="side-btn" href="/docs" target="_blank">API Docs (Swagger)</a>
     </div>
   </aside>
@@ -601,7 +604,7 @@
         <h2>Pragati Engineering College Admissions</h2>
         <p>
           Get verified answers directly from official college data — B.Tech &amp; M.Tech fees,
-          branch-wise seat intake, EAPCET codes, 2026 placements, hostels, and bus routes.
+          branch-wise seat intake, EAPCET codes &amp; cutoffs, 2026 placements, scholarships, hostels, and bus routes.
         </p>
 
         <div class="prompt-grid">
@@ -621,6 +624,14 @@
             <div class="prompt-title">Hostels &amp; Bus Routes</div>
             <div class="prompt-sub">Campus facilities, routes from Kakinada &amp; Rajahmundry</div>
           </div>
+          <div class="prompt-card" onclick="askQuestion('What was the previous year AP EAPCET cutoff rank for CSE and ECE?')">
+            <div class="prompt-title">EAPCET Cutoff Ranks</div>
+            <div class="prompt-sub">Previous year branch-wise closing ranks (OC, EWS, BC)</div>
+          </div>
+          <div class="prompt-card" onclick="askQuestion('Is Jnanabhumi fee reimbursement or AICTE scholarship available?')">
+            <div class="prompt-title">Scholarships &amp; Reimbursement</div>
+            <div class="prompt-sub">Jnanabhumi RTF, AICTE Pragati &amp; attendance rules</div>
+          </div>
         </div>
       </div>
 
@@ -632,7 +643,7 @@
         <input
           id="query-input"
           type="text"
-          placeholder="Ask about fees, EAPCET code PRAG, placements, documents..."
+          placeholder="Ask about fees, EAPCET code PRAG, cutoffs, scholarships, placements..."
           autocomplete="off"
           required
         />
@@ -682,6 +693,7 @@
         const pillClass = meta.is_grounded ? "grounded" : "fallback";
         const pillText = meta.is_grounded ? "Verified Grounded" : "Guardrail Fallback";
         const confPct = Math.round((meta.confidence || 0) * 100);
+        const latencyHtml = meta.latency_ms ? `<span>⚡ ${meta.latency_ms} ms</span>` : "";
         const sourcesHtml = (meta.sources || [])
           .map((s) => `<span class="source-tag">${escapeHtml(s)}</span>`)
           .join("");
@@ -689,6 +701,7 @@
         metaBar.innerHTML = `
           <span class="pill ${pillClass}">${pillText}</span>
           <span>Confidence: <strong>${confPct}%</strong></span>
+          ${latencyHtml}
           ${sourcesHtml}
         `;
 
@@ -729,6 +742,7 @@
       input.value = "";
       sendBtn.disabled = true;
       const typingRow = addTypingIndicator();
+      const t0 = performance.now();
 
       try {
         const res = await fetch("/chat", {
@@ -737,6 +751,7 @@
           body: JSON.stringify({ query, top_k: 3 })
         });
         const data = await res.json();
+        data.latency_ms = Math.round(performance.now() - t0);
         typingRow.remove();
         addMessage(data.answer, "bot", data);
       } catch (err) {

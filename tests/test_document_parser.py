@@ -13,7 +13,7 @@ class TestBrochureParser(unittest.TestCase):
 
     def test_parse_brochure_file_extracts_all_sections(self):
         chunks = self.parser.parse_file(BROCHURE_PATH)
-        self.assertEqual(len(chunks), 9)
+        self.assertEqual(len(chunks), 11)
         sections = [c.section for c in chunks]
         self.assertIn("Fee Structure", sections)
         self.assertIn("Placements and Career Support", sections)

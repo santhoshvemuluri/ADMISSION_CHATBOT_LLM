@@ -27,6 +27,24 @@ SYNONYM_MAP: Dict[str, List[str]] = {
     "diploma": ["lateral", "entry", "ecet", "second"],
     "start": ["commence", "dates", "classes", "august"],
     "scholarship": ["scholarships", "reimbursement", "jvd", "merit", "aid"],
+    # Cutoffs & Ranks
+    "rank": ["cutoff", "closing", "eapcet", "seat"],
+    "ranks": ["cutoff", "closing", "eapcet", "seat"],
+    "cut": ["cutoff", "rank", "closing"],
+    "cutoff": ["rank", "closing", "eapcet", "category"],
+    "cutoffs": ["rank", "closing", "eapcet", "category"],
+    "closing": ["cutoff", "rank", "eapcet"],
+    "oc": ["general", "cutoff", "rank"],
+    "ews": ["cutoff", "rank", "category"],
+    "bc": ["cutoff", "rank", "category"],
+
+    # Scholarships & Fee Reimbursement
+    "scholarship": ["reimbursement", "jnanabhumi", "aicte", "nsp", "rtf"],
+    "scholarships": ["reimbursement", "jnanabhumi", "aicte", "nsp", "rtf"],
+    "reimbursement": ["scholarship", "jnanabhumi", "rtf", "convener"],
+    "jnanabhumi": ["scholarship", "reimbursement", "rtf", "ap"],
+    "rtf": ["reimbursement", "scholarship", "jnanabhumi"],
+    "nsp": ["scholarship", "aicte", "national"],
 }
 
 
